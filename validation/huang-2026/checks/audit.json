@@ -1,0 +1,572 @@
+{
+  "checked_at_utc": "2026-10-03T13:33:53.172376+00:00",
+  "solver_run": false,
+  "software": {
+    "python": "3.12.14",
+    "gmsh": "4.15.2"
+  },
+  "integrity": [
+    {
+      "path": "source/data/1-1 Modal Test Experiment and Numerical Results.xlsx",
+      "matches_publisher": true
+    },
+    {
+      "path": "source/data/1-2 Original data of modal tests.xlsx",
+      "matches_publisher": true
+    },
+    {
+      "path": "source/data/2-1 Tolerance inspection of FDM 3D printer.xlsx",
+      "matches_publisher": true
+    },
+    {
+      "path": "source/data/2-2 Specimen tolerance.xlsx",
+      "matches_publisher": true
+    },
+    {
+      "path": "source/data/3-1 Material property.xlsx",
+      "matches_publisher": true
+    },
+    {
+      "path": "source/data/3-2 Originial date of material tests.xlsx",
+      "matches_publisher": true
+    },
+    {
+      "path": "source/data/4-1 FEM Detail.xlsx",
+      "matches_publisher": true
+    },
+    {
+      "path": "source/data/README.txt",
+      "matches_publisher": true
+    },
+    {
+      "path": "source/cad/ASTM D638-22_TYPE1_Test Specimen.STEP",
+      "matches_publisher": true
+    },
+    {
+      "path": "source/cad/Test1 AR1.8.STEP",
+      "matches_publisher": true
+    },
+    {
+      "path": "source/cad/Test2 AR2.5.STEP",
+      "matches_publisher": true
+    },
+    {
+      "path": "source/cad/Test3 AR5.0.STEP",
+      "matches_publisher": true
+    },
+    {
+      "path": "source/cad/Test4 AR5.0_fef50%.STEP",
+      "matches_publisher": true
+    },
+    {
+      "path": "source/cad/Test5 AR5.0_fef50%.STEP",
+      "matches_publisher": true
+    },
+    {
+      "path": "source/cad/Test6 AR5.0_fef25%.STEP",
+      "matches_publisher": true
+    },
+    {
+      "path": "source/cad/Test7 AR6.0_fef50%.STEP",
+      "matches_publisher": true
+    },
+    {
+      "path": "source/cad/Test8 AR4.0_fef50%.STEP",
+      "matches_publisher": true
+    },
+    {
+      "path": "source/cad/Test9 AR3.0_fef50%.STEP",
+      "matches_publisher": true
+    },
+    {
+      "path": "source/cad/XYZ Calibration cube.STEP",
+      "matches_publisher": true
+    },
+    {
+      "path": "source/fem/AR5_SOLID2.inp",
+      "matches_publisher": true
+    },
+    {
+      "path": "source/fem/AR5_THINBEAM.inp",
+      "matches_publisher": true
+    }
+  ],
+  "workbooks": [
+    {
+      "file": "1-1 Modal Test Experiment and Numerical Results.xlsx",
+      "sheets": [
+        {
+          "name": "Modal Test Result",
+          "rows": 140,
+          "columns": 56
+        }
+      ],
+      "zip_crc_ok": true,
+      "external_link_parts": [],
+      "formula_count": 1305,
+      "error_cells": [],
+      "formula_caches_missing": []
+    },
+    {
+      "file": "1-2 Original data of modal tests.xlsx",
+      "sheets": [
+        {
+          "name": "Original data of modal test",
+          "rows": 3204,
+          "columns": 155
+        }
+      ],
+      "zip_crc_ok": true,
+      "external_link_parts": [],
+      "formula_count": 0,
+      "error_cells": [],
+      "formula_caches_missing": []
+    },
+    {
+      "file": "2-1 Tolerance inspection of FDM 3D printer.xlsx",
+      "sheets": [
+        {
+          "name": "Tolerance inspection of FDM",
+          "rows": 93,
+          "columns": 28
+        }
+      ],
+      "zip_crc_ok": true,
+      "external_link_parts": [],
+      "formula_count": 12,
+      "error_cells": [],
+      "formula_caches_missing": []
+    },
+    {
+      "file": "2-2 Specimen tolerance.xlsx",
+      "sheets": [
+        {
+          "name": "Specimen tolerance",
+          "rows": 126,
+          "columns": 27
+        }
+      ],
+      "zip_crc_ok": true,
+      "external_link_parts": [],
+      "formula_count": 432,
+      "error_cells": [],
+      "formula_caches_missing": []
+    },
+    {
+      "file": "3-1 Material property.xlsx",
+      "sheets": [
+        {
+          "name": "Material property ",
+          "rows": 21,
+          "columns": 12
+        }
+      ],
+      "zip_crc_ok": true,
+      "external_link_parts": [],
+      "formula_count": 63,
+      "error_cells": [],
+      "formula_caches_missing": []
+    },
+    {
+      "file": "3-2 Originial date of material tests.xlsx",
+      "sheets": [
+        {
+          "name": "Original data of material test",
+          "rows": 23268,
+          "columns": 110
+        }
+      ],
+      "zip_crc_ok": true,
+      "external_link_parts": [],
+      "formula_count": 269555,
+      "error_cells": [],
+      "formula_caches_missing": []
+    },
+    {
+      "file": "4-1 FEM Detail.xlsx",
+      "sheets": [
+        {
+          "name": "FEM Detail",
+          "rows": 81,
+          "columns": 8
+        }
+      ],
+      "zip_crc_ok": true,
+      "external_link_parts": [
+        "xl/externalLinks/externalLink1.xml"
+      ],
+      "formula_count": 1,
+      "error_cells": [],
+      "formula_caches_missing": []
+    }
+  ],
+  "cad": [
+    {
+      "file": "ASTM D638-22_TYPE1_Test Specimen.STEP",
+      "step_read_status": "IFSelect_ReturnStatus.IFSelect_RetDone",
+      "transferred_roots": 1,
+      "shape_is_null": false,
+      "brep_valid": true,
+      "solid_count": 1,
+      "bounding_box_mm": [
+        -82.5,
+        -9.5,
+        -0.0,
+        82.5,
+        9.5,
+        3.0
+      ],
+      "extents_mm": [
+        165.0,
+        19.0,
+        3.0
+      ],
+      "volume_mm3": 7869.545559894769
+    },
+    {
+      "file": "Test1 AR1.8.STEP",
+      "step_read_status": "IFSelect_ReturnStatus.IFSelect_RetDone",
+      "transferred_roots": 1,
+      "shape_is_null": false,
+      "brep_valid": true,
+      "solid_count": 1,
+      "bounding_box_mm": [
+        -0.0,
+        -0.0,
+        -0.0,
+        109.0,
+        50.0,
+        4.0
+      ],
+      "extents_mm": [
+        109.0,
+        50.0,
+        4.0
+      ],
+      "volume_mm3": 21332.40534943969
+    },
+    {
+      "file": "Test2 AR2.5.STEP",
+      "step_read_status": "IFSelect_ReturnStatus.IFSelect_RetDone",
+      "transferred_roots": 1,
+      "shape_is_null": false,
+      "brep_valid": true,
+      "solid_count": 1,
+      "bounding_box_mm": [
+        -0.0,
+        -0.0,
+        -0.0,
+        144.0,
+        50.0,
+        4.0
+      ],
+      "extents_mm": [
+        144.0,
+        50.0,
+        4.0
+      ],
+      "volume_mm3": 28332.405349439698
+    },
+    {
+      "file": "Test3 AR5.0.STEP",
+      "step_read_status": "IFSelect_ReturnStatus.IFSelect_RetDone",
+      "transferred_roots": 1,
+      "shape_is_null": false,
+      "brep_valid": true,
+      "solid_count": 1,
+      "bounding_box_mm": [
+        -0.0,
+        -0.0,
+        -0.0,
+        269.0,
+        50.0,
+        4.0
+      ],
+      "extents_mm": [
+        269.0,
+        50.0,
+        4.0
+      ],
+      "volume_mm3": 53332.40534943969,
+      "derived_stl": {
+        "path": "derived/Test3-AR5-uniform-mm.stl",
+        "triangles": 11288,
+        "boundary_or_nonmanifold_edges": 0,
+        "coordinate_units": "mm",
+        "sha256": "a4586bb0c5b85146bf8dc586392305cc58a8573002de852ed650f87d4dc74f33"
+      }
+    },
+    {
+      "file": "Test4 AR5.0_fef50%.STEP",
+      "step_read_status": "IFSelect_ReturnStatus.IFSelect_RetDone",
+      "transferred_roots": 1,
+      "shape_is_null": false,
+      "brep_valid": true,
+      "solid_count": 1,
+      "bounding_box_mm": [
+        -0.0,
+        -0.0,
+        -0.0,
+        269.0,
+        50.0,
+        4.0
+      ],
+      "extents_mm": [
+        269.0,
+        50.0,
+        4.0
+      ],
+      "volume_mm3": 24757.405349439698,
+      "thin_section_chord_width_mm_at_tip": 37.5,
+      "thin_section_fraction_percent": 75.0
+    },
+    {
+      "file": "Test5 AR5.0_fef50%.STEP",
+      "step_read_status": "IFSelect_ReturnStatus.IFSelect_RetDone",
+      "transferred_roots": 1,
+      "shape_is_null": false,
+      "brep_valid": true,
+      "solid_count": 1,
+      "bounding_box_mm": [
+        -0.0,
+        -0.0,
+        -0.0,
+        269.0,
+        50.0,
+        4.0
+      ],
+      "extents_mm": [
+        269.0,
+        50.0,
+        4.0
+      ],
+      "volume_mm3": 34282.4053494397,
+      "thin_section_chord_width_mm_at_tip": 25.0,
+      "thin_section_fraction_percent": 50.0
+    },
+    {
+      "file": "Test6 AR5.0_fef25%.STEP",
+      "step_read_status": "IFSelect_ReturnStatus.IFSelect_RetDone",
+      "transferred_roots": 1,
+      "shape_is_null": false,
+      "brep_valid": true,
+      "solid_count": 1,
+      "bounding_box_mm": [
+        -0.0,
+        -0.0,
+        -0.0,
+        269.0,
+        50.0,
+        4.0
+      ],
+      "extents_mm": [
+        269.0,
+        50.0,
+        4.0
+      ],
+      "volume_mm3": 43807.40534943971,
+      "thin_section_chord_width_mm_at_tip": 12.5,
+      "thin_section_fraction_percent": 25.0,
+      "derived_stl": {
+        "path": "derived/Test6-AR5-actual-fef25-mm.stl",
+        "triangles": 11480,
+        "boundary_or_nonmanifold_edges": 0,
+        "coordinate_units": "mm",
+        "sha256": "4be278ddc41ad99abbed31e0d292ba8cdf80b468ad62aa2ce681389f103bf506"
+      }
+    },
+    {
+      "file": "Test7 AR6.0_fef50%.STEP",
+      "step_read_status": "IFSelect_ReturnStatus.IFSelect_RetDone",
+      "transferred_roots": 1,
+      "shape_is_null": false,
+      "brep_valid": true,
+      "solid_count": 1,
+      "bounding_box_mm": [
+        -0.0,
+        -0.0,
+        -0.0,
+        319.0,
+        50.0,
+        4.0
+      ],
+      "extents_mm": [
+        319.0,
+        50.0,
+        4.0
+      ],
+      "volume_mm3": 40532.4053494397,
+      "thin_section_chord_width_mm_at_tip": 25.0,
+      "thin_section_fraction_percent": 50.0
+    },
+    {
+      "file": "Test8 AR4.0_fef50%.STEP",
+      "step_read_status": "IFSelect_ReturnStatus.IFSelect_RetDone",
+      "transferred_roots": 1,
+      "shape_is_null": false,
+      "brep_valid": true,
+      "solid_count": 1,
+      "bounding_box_mm": [
+        -0.0,
+        -0.0,
+        -0.0,
+        219.0,
+        50.0,
+        4.0
+      ],
+      "extents_mm": [
+        219.0,
+        50.0,
+        4.0
+      ],
+      "volume_mm3": 28032.405349439694,
+      "thin_section_chord_width_mm_at_tip": 25.0,
+      "thin_section_fraction_percent": 50.0
+    },
+    {
+      "file": "Test9 AR3.0_fef50%.STEP",
+      "step_read_status": "IFSelect_ReturnStatus.IFSelect_RetDone",
+      "transferred_roots": 1,
+      "shape_is_null": false,
+      "brep_valid": true,
+      "solid_count": 1,
+      "bounding_box_mm": [
+        -0.0,
+        -0.0,
+        -0.0,
+        169.0,
+        50.0,
+        4.0
+      ],
+      "extents_mm": [
+        169.0,
+        50.0,
+        4.0
+      ],
+      "volume_mm3": 21782.405349439694,
+      "thin_section_chord_width_mm_at_tip": 25.0,
+      "thin_section_fraction_percent": 50.0
+    },
+    {
+      "file": "XYZ Calibration cube.STEP",
+      "step_read_status": "IFSelect_ReturnStatus.IFSelect_RetDone",
+      "transferred_roots": 0,
+      "shape_is_null": true,
+      "brep_valid": false,
+      "solid_count": 0
+    }
+  ],
+  "material_checks": {
+    "sheet": "Material property ",
+    "B3_value": "1993.96241390048`",
+    "E3_formula": "=AVERAGE(B3:D3)",
+    "E3_cached_MPa": 2073.93333932618,
+    "three_value_mean_if_trailing_backtick_removed_MPa": 2047.27636418428,
+    "J12_overall_mean_formula": "=AVERAGE(B3:D3,B9:D9,B6:D6,B12:D12,B15:D15,B18:D18,B21:D21)",
+    "J12_cached_MPa": 2113.1473435898133,
+    "K12_overall_std_formula": "=STDEV(B9:D9,B15:D15,B21:D21)",
+    "K12_cached_MPa": 104.89976784771588,
+    "source_modified": false
+  },
+  "test3_2": {
+    "geometry_file": "source/cad/Test3 AR5.0.STEP",
+    "specimen": "Test3-2",
+    "reference_workbook": "1-1 Modal Test Experiment and Numerical Results.xlsx",
+    "sheet": "Modal Test Result",
+    "experimental_modes": [
+      {
+        "mode": "1-B",
+        "frequency_hz": 15.25,
+        "cell": "F33"
+      },
+      {
+        "mode": "2-B",
+        "frequency_hz": 98.5,
+        "cell": "F34"
+      },
+      {
+        "mode": "1-T",
+        "frequency_hz": 140.5,
+        "cell": "F35"
+      },
+      {
+        "mode": "3-B",
+        "frequency_hz": 277,
+        "cell": "F36"
+      },
+      {
+        "mode": "4-B",
+        "frequency_hz": 543.5,
+        "cell": "F37"
+      }
+    ],
+    "dimensional_mean_cells": {
+      "G39": 266.83600000000007,
+      "H39": 4.042,
+      "I39": 49.64
+    },
+    "print_label_I31": "Horizontal Print",
+    "normalization_formula_H33": "=2*3.14158*F33*(12*1185*0.004042*0.24684^4*0.91/2100000000/0.004042^3)^0.5",
+    "first_mode_mean_M33": {
+      "formula": "=AVERAGE(B33,F33)",
+      "cached_hz": 14.875,
+      "three_displayed_specimen_mean_hz": 15.416666666666666
+    },
+    "reported_resolution_H39_hz": 0.5,
+    "raw_spectrum": {
+      "workbook": "1-2 Original data of modal tests.xlsx",
+      "sheet": "Original data of modal test",
+      "columns": "AA:AB",
+      "points": 1600,
+      "min_hz": 0.5,
+      "max_hz": 800.0,
+      "step_sizes_hz": [
+        0.5
+      ],
+      "strictly_increasing": true,
+      "nearest_peaks": [
+        {
+          "mode": "1-B",
+          "frequency_hz": 15.25,
+          "cell": "F33",
+          "nearest_local_max_hz": 15.5,
+          "delta_hz": 0.25,
+          "spectrum_row": 35
+        },
+        {
+          "mode": "2-B",
+          "frequency_hz": 98.5,
+          "cell": "F34",
+          "nearest_local_max_hz": 98.5,
+          "delta_hz": 0.0,
+          "spectrum_row": 201
+        },
+        {
+          "mode": "1-T",
+          "frequency_hz": 140.5,
+          "cell": "F35",
+          "nearest_local_max_hz": 140.0,
+          "delta_hz": -0.5,
+          "spectrum_row": 284
+        },
+        {
+          "mode": "3-B",
+          "frequency_hz": 277,
+          "cell": "F36",
+          "nearest_local_max_hz": 277.0,
+          "delta_hz": 0.0,
+          "spectrum_row": 558
+        },
+        {
+          "mode": "4-B",
+          "frequency_hz": 543.5,
+          "cell": "F37",
+          "nearest_local_max_hz": 543.5,
+          "delta_hz": 0.0,
+          "spectrum_row": 1091
+        }
+      ],
+      "note": "Local maxima confirm frequency consistency only; mode shapes have not been independently classified."
+    }
+  }
+}

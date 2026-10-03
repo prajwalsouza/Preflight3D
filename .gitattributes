@@ -1,0 +1,2 @@
+# Preserve the publisher's original bytes and hashes across operating systems.
+validation/huang-2026/source/** -text -whitespace

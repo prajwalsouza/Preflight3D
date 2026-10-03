@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "preflight3d": {
+      "command": ".venv/Scripts/python.exe",
+      "args": [
+        "app/formcheck_mcp.py"
+      ]
+    }
+  }
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "file": "derived/Test3-AR5-uniform-mm.stl",
+    "binary_length_ok": true,
+    "triangle_count": 11288,
+    "finite_vertices": true,
+    "bounds_mm": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        269.0,
+        50.0,
+        4.0
+      ]
+    ],
+    "edge_weld_tolerance_mm": 1e-06,
+    "boundary_or_nonmanifold_edges": 0,
+    "volume_mm3": 53337.89001081776,
+    "relative_volume_difference_from_step": 0.00010283919020976925
+  },
+  {
+    "file": "derived/Test6-AR5-actual-fef25-mm.stl",
+    "binary_length_ok": true,
+    "triangle_count": 11480,
+    "finite_vertices": true,
+    "bounds_mm": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        269.0,
+        50.0,
+        4.0
+      ]
+    ],
+    "edge_weld_tolerance_mm": 1e-06,
+    "boundary_or_nonmanifold_edges": 0,
+    "volume_mm3": 43812.864561275426,
+    "relative_volume_difference_from_step": 0.00012461847014611074
+  }
+]

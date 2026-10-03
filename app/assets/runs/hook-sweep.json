@@ -1,0 +1,60 @@
+{
+  "part": "hook",
+  "param": {
+    "key": "arm",
+    "label": "Arm thickness",
+    "default": 8,
+    "lo": 4,
+    "hi": 14,
+    "role": "Arm bending: stiffness grows with thickness\u00b3",
+    "exponent": 3,
+    "unit": "mm"
+  },
+  "setup": {
+    "material": "PETG",
+    "axis": "y",
+    "temperature_c": 40.0,
+    "printer": "bambu-x1",
+    "nozzle_mm": 0.4,
+    "layer_mm": 0.2,
+    "walls": 3,
+    "infill_pct": 20.0,
+    "overhang_deg": 45.0
+  },
+  "rows": [
+    {
+      "value": 8.0,
+      "est_stiffness_rel": 1.0,
+      "grams": 13.2,
+      "cost": 0.2893887726959127,
+      "hours": 0.280965385484622,
+      "min_wall_mm": 5.0,
+      "leak": "pass",
+      "overhang_mm2": 224,
+      "peak_stress_mpa": 11.653659317330458,
+      "flex_mm": 0.7166041734322711,
+      "stiffness_n_per_mm": 41.02683334815758,
+      "heat_mm": 0,
+      "safety_factor": 1.887819044725568
+    },
+    {
+      "value": 10.0,
+      "est_stiffness_rel": 1.953125,
+      "grams": 13.5,
+      "cost": 0.29614354709591273,
+      "hours": 0.2875235452068442,
+      "min_wall_mm": 5.0,
+      "leak": "pass",
+      "overhang_mm2": 192,
+      "peak_stress_mpa": 11.464081175130028,
+      "flex_mm": 0.5107916962361911,
+      "stiffness_n_per_mm": 57.55770936888014,
+      "heat_mm": 0,
+      "safety_factor": 1.9190373536194427
+    }
+  ],
+  "engine": "calculix",
+  "completed_utc": "2026-10-03T21:03:52Z",
+  "recommendation": null,
+  "analyses": true
+}

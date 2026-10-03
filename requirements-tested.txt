@@ -1,0 +1,5 @@
+# Exact Windows environment used for the recorded October 2026 acceptance run.
+gmsh==4.15.2
+numpy==2.5.3
+python-dotenv==1.2.4
+scipy==1.18.1

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b3466"><title>Preflight3D — check a print before it exists</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="printcheck.css"></head>
+<body>
+<div class="stage" id="stage">
+  <canvas id="gl" aria-label="3D blueprint of the selected part. Drag to orbit, scroll to zoom, click faces to mark them." role="img"></canvas>
+  <canvas id="overlay" aria-hidden="true"></canvas>
+  <p class="stage-message" id="stageMessage" hidden></p>
+</div>
+
+<header class="topbar">
+  <a class="brand" href="printcheck.html" aria-label="Preflight3D home"><span class="brand-mark">PF</span><span class="brand-text"><b>PREFLIGHT3D</b><small>check before you print</small></span></a>
+  <ol class="rail" id="rail" aria-label="Steps">
+    <li><button data-step="1"><i>01</i>Part</button></li>
+    <li><button data-step="2"><i>02</i>Setup</button></li>
+    <li><button data-step="3"><i>03</i>Solve</button></li>
+    <li><button data-step="4"><i>04</i>Results</button></li>
+  </ol>
+  <div class="links"><span class="solver-pill" id="solverPill">CalculiX…</span><button class="icon-btn" id="settingsBtn" type="button" aria-label="Settings" aria-expanded="false" aria-controls="settings"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button></div>
+</header>
+
+<aside class="panel left" id="left" aria-live="polite"></aside>
+<aside class="panel right" id="right" aria-live="polite"></aside>
+<aside class="panel settings" id="settings" hidden aria-label="Settings"></aside>
+
+<div class="dock" id="dock">
+  <label class="scale" id="scaleWrap" hidden><span>Deform <output id="scaleValue">×0</output></span><input id="scale" type="range" min="0" max="1" step=".001" value=".5" aria-label="Deformation exaggeration"></label>
+  <button class="tool" id="wire" aria-pressed="false" type="button" title="Show the triangle mesh"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM4 12h16M12 4v16M4 4l16 16M12 4l8 8M4 12l8 8"/></svg>Mesh</button>
+  <button class="tool" id="layersBtn" aria-pressed="false" type="button" title="Show print layers"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 21 8l-9 5-9-5zM3 12.5l9 5 9-5M3 17l9 5 9-5"/></svg>Layers</button>
+  <button class="tool icon-only" id="demoBtn" type="button" aria-label="Watch the explainer" title="Watch the explainer"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM10 8.6v6.8l5.4-3.4z"/></svg></button>
+  <button class="tool" id="resetView" type="button" aria-label="Reset view" title="Reset view"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7M3 4v5h5"/></svg></button>
+</div>
+
+<div class="titleblock" id="titleblock" aria-hidden="true">
+  <div><small>PART</small><b id="tbPart">—</b></div>
+  <div><small>MATERIAL</small><b id="tbMat">—</b></div>
+  <div><small>BUILD</small><b id="tbAxis">—</b></div>
+  <div><small>SERVICE</small><b id="tbTemp">—</b></div>
+  <div><small>SHEET</small><b id="tbSheet">1 / 4</b></div>
+  <div><small>PRINTER</small><b id="tbDate">—</b></div>
+</div>
+
+<div class="probe" id="probe" hidden role="tooltip"></div>
+<section class="demo" id="demo" hidden aria-label="Preflight3D explainer: why 3D prints fail">
+  <div class="demo-card" id="demoCard">
+    <p class="kicker">Preflight3D</p>
+    <h2>Why 3D prints <em>fail.</em></h2>
+    <button class="demo-go" type="button" aria-label="Play the explainer"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg></button>
+    <small>Preparing the scenes…</small>
+  </div>
+  <div class="pf-head" id="demoHead"><p class="pf-kick" id="demoKick"></p><h2 id="demoTitle"></h2><p id="demoSub"></p></div>
+  <div class="pf-notes" id="demoNotes" aria-hidden="true"></div>
+  <div class="pf-notes" id="demoPins" aria-live="polite"></div>
+  <p class="pf-hint" id="demoHint"></p>
+  <div class="pf-hover" id="demoHover" hidden></div>
+  <div class="pf-note pf-brim on" id="demoBrim" hidden style="--tone:#7ee8b0"></div>
+  <p class="sr-only" id="demoCaption" aria-live="polite"></p>
+  <div class="demo-end" id="demoEnd" hidden>
+    <button class="primary" id="demoTry" type="button"><span>Try it on your part</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    <button class="secondary" id="demoAgain" type="button"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7M3 4v5h5"/></svg>Watch again</button>
+  </div>
+  <div class="pf-tip" id="beatTip" hidden></div>
+  <div class="demo-bar">
+    <button class="demo-ctl" id="demoPrev" type="button" aria-label="Previous chapter"><svg class="ic fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6v12L9 12zM6 6v12"/></svg></button>
+    <button class="demo-ctl play" id="demoPlay" type="button" aria-label="Play"></button>
+    <button class="demo-ctl" id="demoNext" type="button" aria-label="Next chapter"><svg class="ic fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6v12l9-6zM18 6v12"/></svg></button>
+    <div class="beats" id="demoBeats"></div>
+    <button class="demo-ctl" id="demoVoice" type="button" aria-label="Narration"></button>
+    <span class="demo-time" id="demoTime">0:00</span>
+    <button class="demo-ctl" id="demoClose" type="button" aria-label="Close the explainer"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </div>
+</section>
+<p class="hint" id="hint"></p>
+<input type="file" id="fileInput" accept=".step,.stp,.stl,.obj,.3mf,.glb,.gltf,.scad" hidden>
+<div class="drop-veil" id="dropVeil" hidden><p>Drop the part file to draft it</p></div>
+
+<script type="module" src="printcheck.mjs"></script></body></html>

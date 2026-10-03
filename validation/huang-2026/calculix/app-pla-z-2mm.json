@@ -1,0 +1,131 @@
+{
+  "engine": "calculix",
+  "case": "app-pla-z",
+  "solver_time_s": 25.43517090000023,
+  "timing_scope": "local solver process including file I/O",
+  "version": "2.23",
+  "threads": 2,
+  "mesh_size_mm": 2.0,
+  "nodes": 62941,
+  "tetrahedra": 35238,
+  "element_type": "C3D10",
+  "dimensions_mm": [
+    246.84,
+    49.64,
+    4.042
+  ],
+  "material": {
+    "name": "PLA",
+    "density": 1240,
+    "e_plane": 2400000000.0,
+    "e_build": 1200000000.0,
+    "g_plane": 820000000.0,
+    "g_build": 450000000.0,
+    "cte_plane": 6.8e-05,
+    "cte_build": 7.8e-05,
+    "strength_plane": 45000000.0,
+    "strength_build": 22000000.0,
+    "hdt_c": 55,
+    "price_kg": 20,
+    "color": "#dc835d",
+    "note": "Stiff and easy; softens near 55 \u00b0C."
+  },
+  "axis": "z",
+  "source_step_sha256": "9130625285e7db444e10070ae9aaf61c1c379132a08332e8c94fadd56f6f5188",
+  "modes": [
+    {
+      "mode": 1,
+      "hz": 15.0724,
+      "type": "bending"
+    },
+    {
+      "mode": 2,
+      "hz": 94.16414,
+      "type": "bending"
+    },
+    {
+      "mode": 3,
+      "hz": 136.289,
+      "type": "torsion"
+    },
+    {
+      "mode": 4,
+      "hz": 177.5717,
+      "type": "in-plane"
+    },
+    {
+      "mode": 5,
+      "hz": 263.1318,
+      "type": "bending"
+    },
+    {
+      "mode": 6,
+      "hz": 417.4591,
+      "type": "torsion"
+    },
+    {
+      "mode": 7,
+      "hz": 514.3239,
+      "type": "bending"
+    },
+    {
+      "mode": 8,
+      "hz": 723.0954,
+      "type": "torsion"
+    },
+    {
+      "mode": 9,
+      "hz": 846.8206,
+      "type": "bending"
+    },
+    {
+      "mode": 10,
+      "hz": 946.7986,
+      "type": "in-plane"
+    }
+  ],
+  "matched": [
+    {
+      "mode": 1,
+      "hz": 15.0724,
+      "type": "bending"
+    },
+    {
+      "mode": 2,
+      "hz": 94.16414,
+      "type": "bending"
+    },
+    {
+      "mode": 3,
+      "hz": 136.289,
+      "type": "torsion"
+    },
+    {
+      "mode": 5,
+      "hz": 263.1318,
+      "type": "bending"
+    },
+    {
+      "mode": 7,
+      "hz": 514.3239,
+      "type": "bending"
+    }
+  ],
+  "experimental_hz": [
+    15.25,
+    98.5,
+    140.5,
+    277.0,
+    543.5
+  ],
+  "error_percent": [
+    -1.1645901639344314,
+    -4.401888324873093,
+    -2.9971530249110367,
+    -5.0065703971119095,
+    -5.368187672493107
+  ],
+  "elapsed_s": 34.163592799999606,
+  "artifacts_dir": "P:\\Github\\Preflight3D\\data\\validation-calculix\\app-pla-z\\2mm",
+  "scope": "Assumed effective clamp x=0 and build Z; no fitted parameters. Homogeneous solid approximation."
+}

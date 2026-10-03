@@ -1,0 +1,130 @@
+{
+  "engine": "calculix",
+  "case": "paper",
+  "solver_time_s": 3.29829860000018,
+  "timing_scope": "local solver process including file I/O",
+  "version": "2.23",
+  "threads": 2,
+  "mesh_size_mm": 4.0,
+  "nodes": 12240,
+  "tetrahedra": 5921,
+  "element_type": "C3D10",
+  "dimensions_mm": [
+    246.84,
+    49.64,
+    4.042
+  ],
+  "material": {
+    "name": "PLA",
+    "density": 1185,
+    "e_plane": 2100000000.0,
+    "e_build": 2100000000.0,
+    "g_plane": 807692307.6923077,
+    "g_build": 807692307.6923077,
+    "cte_plane": 6.8e-05,
+    "cte_build": 7.8e-05,
+    "strength_plane": 45000000.0,
+    "strength_build": 22000000.0,
+    "hdt_c": 55,
+    "price_kg": 20,
+    "color": "#dc835d",
+    "note": "Stiff and easy; softens near 55 \u00b0C."
+  },
+  "axis": "z",
+  "source_step_sha256": "9130625285e7db444e10070ae9aaf61c1c379132a08332e8c94fadd56f6f5188",
+  "modes": [
+    {
+      "mode": 1,
+      "hz": 14.44516,
+      "type": "bending"
+    },
+    {
+      "mode": 2,
+      "hz": 90.33841,
+      "type": "bending"
+    },
+    {
+      "mode": 3,
+      "hz": 139.6031,
+      "type": "torsion"
+    },
+    {
+      "mode": 4,
+      "hz": 170.4536,
+      "type": "in-plane"
+    },
+    {
+      "mode": 5,
+      "hz": 252.984,
+      "type": "bending"
+    },
+    {
+      "mode": 6,
+      "hz": 427.012,
+      "type": "torsion"
+    },
+    {
+      "mode": 7,
+      "hz": 496.0193,
+      "type": "bending"
+    },
+    {
+      "mode": 8,
+      "hz": 737.8794,
+      "type": "torsion"
+    },
+    {
+      "mode": 9,
+      "hz": 819.7816,
+      "type": "bending"
+    },
+    {
+      "mode": 10,
+      "hz": 919.3413,
+      "type": "in-plane"
+    }
+  ],
+  "matched": [
+    {
+      "mode": 1,
+      "hz": 14.44516,
+      "type": "bending"
+    },
+    {
+      "mode": 2,
+      "hz": 90.33841,
+      "type": "bending"
+    },
+    {
+      "mode": 3,
+      "hz": 139.6031,
+      "type": "torsion"
+    },
+    {
+      "mode": 5,
+      "hz": 252.984,
+      "type": "bending"
+    },
+    {
+      "mode": 7,
+      "hz": 496.0193,
+      "type": "bending"
+    }
+  ],
+  "experimental_hz": [
+    15.25,
+    98.5,
+    140.5,
+    277.0,
+    543.5
+  ],
+  "error_percent": [
+    -5.2776393442622975,
+    -8.285878172588834,
+    -0.6383629893238374,
+    -8.670036101083035,
+    -8.736099356025761
+  ],
+  "elapsed_s": 4.6999024000001555,
+  "scope": "Assumed effective clamp x=0 and build Z; no fitted parameters. Homogeneous solid approximation."
+}

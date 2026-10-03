@@ -1,0 +1,208 @@
+{
+  "downloaded_at_utc": "2026-10-03T13:29:53.940270+00:00",
+  "title": "Experimental and numerical data from comparative analysis of candidate structural models for active camber morphing wings",
+  "authors": [
+    "Ke Huang",
+    "Jiaying Zhang"
+  ],
+  "dataset_doi": "10.17632/8jxw5533py.2",
+  "dataset_version": 2,
+  "dataset_url": "https://data.mendeley.com/datasets/8jxw5533py/2",
+  "paper_doi": "10.1016/j.dib.2026.113015",
+  "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13333362/",
+  "dataset_license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "scope": "All 7 source workbooks, source README, all 11 STEP models, and two AR5 Abaqus reference decks. Other FE decks and modal videos are not included.",
+  "validation_scope": "Local Test3-2 modal comparison, with assumed effective clamp and build Z. Other physics/materials are not experimentally validated.",
+  "files": [
+    {
+      "path": "source/data/1-1 Modal Test Experiment and Numerical Results.xlsx",
+      "file_id": "d8280c9e-63d7-43fb-8d27-a7e511452f9c",
+      "bytes": 68631,
+      "sha256": "34545c9f937404864ad34a4d6dd5c03c0f23b20138115a5bf3dc61fea5749408",
+      "publisher_sha256": "34545c9f937404864ad34a4d6dd5c03c0f23b20138115a5bf3dc61fea5749408",
+      "download_url": "https://data.mendeley.com/public-files/datasets/8jxw5533py/files/d8280c9e-63d7-43fb-8d27-a7e511452f9c/file_downloaded",
+      "verified": true
+    },
+    {
+      "path": "source/data/1-2 Original data of modal tests.xlsx",
+      "file_id": "1306b580-93b5-4e85-b9b6-26415ba1e24c",
+      "bytes": 2340970,
+      "sha256": "b9b4ce47a484439d5d495d8dfe487d307ae720f3b326d7213f2614588a88aa27",
+      "publisher_sha256": "b9b4ce47a484439d5d495d8dfe487d307ae720f3b326d7213f2614588a88aa27",
+      "download_url": "https://data.mendeley.com/public-files/datasets/8jxw5533py/files/1306b580-93b5-4e85-b9b6-26415ba1e24c/file_downloaded",
+      "verified": true
+    },
+    {
+      "path": "source/data/2-1 Tolerance inspection of FDM 3D printer.xlsx",
+      "file_id": "6e253e87-3fb5-4ec9-9a6d-2d605adf1fa9",
+      "bytes": 14829,
+      "sha256": "7c7c7da128f7c19ad77a4f84a62dbd427d301c18b7ef971671dce48553ac677f",
+      "publisher_sha256": "7c7c7da128f7c19ad77a4f84a62dbd427d301c18b7ef971671dce48553ac677f",
+      "download_url": "https://data.mendeley.com/public-files/datasets/8jxw5533py/files/6e253e87-3fb5-4ec9-9a6d-2d605adf1fa9/file_downloaded",
+      "verified": true
+    },
+    {
+      "path": "source/data/2-2 Specimen tolerance.xlsx",
+      "file_id": "de65544a-1d52-42f6-a374-b43ea01e7916",
+      "bytes": 30651,
+      "sha256": "80470d582a0bbc8cf6392352bb4583e7b468fb8fa0986fef32706744e7548c59",
+      "publisher_sha256": "80470d582a0bbc8cf6392352bb4583e7b468fb8fa0986fef32706744e7548c59",
+      "download_url": "https://data.mendeley.com/public-files/datasets/8jxw5533py/files/de65544a-1d52-42f6-a374-b43ea01e7916/file_downloaded",
+      "verified": true
+    },
+    {
+      "path": "source/data/3-1 Material property.xlsx",
+      "file_id": "8d5a41d1-1c63-454d-b27d-bdf8b5132d04",
+      "bytes": 13541,
+      "sha256": "bc59ed28723893f111c2cf5e3cd8f70c8f51ea627f28a232501cd13557c8fbcd",
+      "publisher_sha256": "bc59ed28723893f111c2cf5e3cd8f70c8f51ea627f28a232501cd13557c8fbcd",
+      "download_url": "https://data.mendeley.com/public-files/datasets/8jxw5533py/files/8d5a41d1-1c63-454d-b27d-bdf8b5132d04/file_downloaded",
+      "verified": true
+    },
+    {
+      "path": "source/data/3-2 Originial date of material tests.xlsx",
+      "file_id": "33090214-2017-492c-b464-a30cdbbff2fa",
+      "bytes": 16590257,
+      "sha256": "0e9ef3c7ae638cb3544c119f21531a7f963f91ffc490976bd21ae41bb80724cc",
+      "publisher_sha256": "0e9ef3c7ae638cb3544c119f21531a7f963f91ffc490976bd21ae41bb80724cc",
+      "download_url": "https://data.mendeley.com/public-files/datasets/8jxw5533py/files/33090214-2017-492c-b464-a30cdbbff2fa/file_downloaded",
+      "verified": true
+    },
+    {
+      "path": "source/data/4-1 FEM Detail.xlsx",
+      "file_id": "5464c737-90d1-481b-98bf-1b7bc2d1d21e",
+      "bytes": 17269,
+      "sha256": "61d982ca4d29bcfa24f7bed9598af3a20f23b1d890aa9303b75127459d0652f2",
+      "publisher_sha256": "61d982ca4d29bcfa24f7bed9598af3a20f23b1d890aa9303b75127459d0652f2",
+      "download_url": "https://data.mendeley.com/public-files/datasets/8jxw5533py/files/5464c737-90d1-481b-98bf-1b7bc2d1d21e/file_downloaded",
+      "verified": true
+    },
+    {
+      "path": "source/data/README.txt",
+      "file_id": "14291801-613d-4a7a-a85f-275a87b5a385",
+      "bytes": 9447,
+      "sha256": "9d2ccb4abf16c64d6362c51774a46c7bfbb71838f4b4916ddd40cf96a607cb2b",
+      "publisher_sha256": "9d2ccb4abf16c64d6362c51774a46c7bfbb71838f4b4916ddd40cf96a607cb2b",
+      "download_url": "https://data.mendeley.com/public-files/datasets/8jxw5533py/files/14291801-613d-4a7a-a85f-275a87b5a385/file_downloaded",
+      "verified": true
+    },
+    {
+      "path": "source/cad/ASTM D638-22_TYPE1_Test Specimen.STEP",
+      "file_id": "06342b06-a0f4-4eba-9043-18a25f185b5a",
+      "bytes": 34015,
+      "sha256": "6852d24ea042ab25f49ff79534197043b7356963220a2d3c0603ce355aee8400",
+      "publisher_sha256": "6852d24ea042ab25f49ff79534197043b7356963220a2d3c0603ce355aee8400",
+      "download_url": "https://data.mendeley.com/public-files/datasets/8jxw5533py/files/06342b06-a0f4-4eba-9043-18a25f185b5a/file_downloaded",
+      "verified": true
+    },
+    {
+      "path": "source/cad/Test1 AR1.8.STEP",
+      "file_id": "c78d864e-a2e0-4ec0-a328-0ef7b5f41090",
+      "bytes": 41253,
+      "sha256": "bb4f17c5068167e576c23d22a532f3294b3d0e54f502bd86803636ee33eb54c1",
+      "publisher_sha256": "bb4f17c5068167e576c23d22a532f3294b3d0e54f502bd86803636ee33eb54c1",
+      "download_url": "https://data.mendeley.com/public-files/datasets/8jxw5533py/files/c78d864e-a2e0-4ec0-a328-0ef7b5f41090/file_downloaded",
+      "verified": true
+    },
+    {
+      "path": "source/cad/Test2 AR2.5.STEP",
+      "file_id": "2c352fe1-744a-4d08-b784-9033a71fc70e",
+      "bytes": 41262,
+      "sha256": "e9c816732a3a8b511dc2a68c473516a2d2deaf7fc5f1a89d0693855cd669c6f2",
+      "publisher_sha256": "e9c816732a3a8b511dc2a68c473516a2d2deaf7fc5f1a89d0693855cd669c6f2",
+      "download_url": "https://data.mendeley.com/public-files/datasets/8jxw5533py/files/2c352fe1-744a-4d08-b784-9033a71fc70e/file_downloaded",
+      "verified": true
+    },
+    {
+      "path": "source/cad/Test3 AR5.0.STEP",
+      "file_id": "ff124e85-85ad-4f8f-8851-830ba7207d0f",
+      "bytes": 41284,
+      "sha256": "9130625285e7db444e10070ae9aaf61c1c379132a08332e8c94fadd56f6f5188",
+      "publisher_sha256": "9130625285e7db444e10070ae9aaf61c1c379132a08332e8c94fadd56f6f5188",
+      "download_url": "https://data.mendeley.com/public-files/datasets/8jxw5533py/files/ff124e85-85ad-4f8f-8851-830ba7207d0f/file_downloaded",
+      "verified": true
+    },
+    {
+      "path": "source/cad/Test4 AR5.0_fef50%.STEP",
+      "file_id": "10b2ed6c-4e61-4b7a-a91f-e570f2e565c5",
+      "bytes": 55040,
+      "sha256": "28fdc35aa896ee90bd1310aed37600f1a6f5fe4fdf1bf895011e4c8ec2b14b7c",
+      "publisher_sha256": "28fdc35aa896ee90bd1310aed37600f1a6f5fe4fdf1bf895011e4c8ec2b14b7c",
+      "download_url": "https://data.mendeley.com/public-files/datasets/8jxw5533py/files/10b2ed6c-4e61-4b7a-a91f-e570f2e565c5/file_downloaded",
+      "verified": true
+    },
+    {
+      "path": "source/cad/Test5 AR5.0_fef50%.STEP",
+      "file_id": "45330d40-6613-40c2-9881-73900a8b0421",
+      "bytes": 55021,
+      "sha256": "0173c75adb03d48b5390f06c2324c3514328d42ffa369e310980a535cd5dd783",
+      "publisher_sha256": "0173c75adb03d48b5390f06c2324c3514328d42ffa369e310980a535cd5dd783",
+      "download_url": "https://data.mendeley.com/public-files/datasets/8jxw5533py/files/45330d40-6613-40c2-9881-73900a8b0421/file_downloaded",
+      "verified": true
+    },
+    {
+      "path": "source/cad/Test6 AR5.0_fef25%.STEP",
+      "file_id": "34afbcde-6702-46fe-a2fc-6e38258ad826",
+      "bytes": 55009,
+      "sha256": "c94e208191d30352f9e3030424eed547cbb19a9f213383a871c9ff6e99b56f33",
+      "publisher_sha256": "c94e208191d30352f9e3030424eed547cbb19a9f213383a871c9ff6e99b56f33",
+      "download_url": "https://data.mendeley.com/public-files/datasets/8jxw5533py/files/34afbcde-6702-46fe-a2fc-6e38258ad826/file_downloaded",
+      "verified": true
+    },
+    {
+      "path": "source/cad/Test7 AR6.0_fef50%.STEP",
+      "file_id": "2e7f04cd-027a-4575-821b-786340981eef",
+      "bytes": 54999,
+      "sha256": "7e770269694f2e104dd36d4c8fbdcf924e7348c78a1f4d692d2256045aeebc23",
+      "publisher_sha256": "7e770269694f2e104dd36d4c8fbdcf924e7348c78a1f4d692d2256045aeebc23",
+      "download_url": "https://data.mendeley.com/public-files/datasets/8jxw5533py/files/2e7f04cd-027a-4575-821b-786340981eef/file_downloaded",
+      "verified": true
+    },
+    {
+      "path": "source/cad/Test8 AR4.0_fef50%.STEP",
+      "file_id": "20dd6de1-2e9a-43c6-a061-16525fb1b0a4",
+      "bytes": 55023,
+      "sha256": "ade469df6ffc42a5123cfbf0088202cfcc4b2b779aa9028e9ef9719407b6a30d",
+      "publisher_sha256": "ade469df6ffc42a5123cfbf0088202cfcc4b2b779aa9028e9ef9719407b6a30d",
+      "download_url": "https://data.mendeley.com/public-files/datasets/8jxw5533py/files/20dd6de1-2e9a-43c6-a061-16525fb1b0a4/file_downloaded",
+      "verified": true
+    },
+    {
+      "path": "source/cad/Test9 AR3.0_fef50%.STEP",
+      "file_id": "b736bc8e-40b6-4452-bc30-00954149676d",
+      "bytes": 55014,
+      "sha256": "d252462d0032832b90e9f238f52b5ddebfe16f39dadafa184733e8e4fd03f7d1",
+      "publisher_sha256": "d252462d0032832b90e9f238f52b5ddebfe16f39dadafa184733e8e4fd03f7d1",
+      "download_url": "https://data.mendeley.com/public-files/datasets/8jxw5533py/files/b736bc8e-40b6-4452-bc30-00954149676d/file_downloaded",
+      "verified": true
+    },
+    {
+      "path": "source/cad/XYZ Calibration cube.STEP",
+      "file_id": "24490040-aabf-45af-b388-2bba3908f9e7",
+      "bytes": 4486,
+      "sha256": "c32b8dd7b060eca29edc89d42c3f985eff7046e96006d8900b567cac895c72fa",
+      "publisher_sha256": "c32b8dd7b060eca29edc89d42c3f985eff7046e96006d8900b567cac895c72fa",
+      "download_url": "https://data.mendeley.com/public-files/datasets/8jxw5533py/files/24490040-aabf-45af-b388-2bba3908f9e7/file_downloaded",
+      "verified": true
+    },
+    {
+      "path": "source/fem/AR5_SOLID2.inp",
+      "file_id": "96c335b6-ce76-4c22-9aeb-38fb4b6f70cd",
+      "bytes": 840796,
+      "sha256": "e56369f37f640ede3411237853b7397b2e3ecfc2dd8ecc7bc0ccff0d8f57c943",
+      "publisher_sha256": "e56369f37f640ede3411237853b7397b2e3ecfc2dd8ecc7bc0ccff0d8f57c943",
+      "download_url": "https://data.mendeley.com/public-files/datasets/8jxw5533py/files/96c335b6-ce76-4c22-9aeb-38fb4b6f70cd/file_downloaded",
+      "verified": true
+    },
+    {
+      "path": "source/fem/AR5_THINBEAM.inp",
+      "file_id": "d1bf7aab-ef44-4230-827a-327ffd0c9ae5",
+      "bytes": 34479,
+      "sha256": "e95e370926f8655e1cffe6ca980ca316f815990c86044972a8bb9997b7a91dd3",
+      "publisher_sha256": "e95e370926f8655e1cffe6ca980ca316f815990c86044972a8bb9997b7a91dd3",
+      "download_url": "https://data.mendeley.com/public-files/datasets/8jxw5533py/files/d1bf7aab-ef44-4230-827a-327ffd0c9ae5/file_downloaded",
+      "verified": true
+    }
+  ]
+}
